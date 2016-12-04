@@ -1,1 +1,1 @@
-Looking to help to make more User friendly and need to add call to action on <a href="http://www.arenalguru.com/">Costa Rica Real Estate</a> Blog
+Looking to help to make this page more User friendly and need to add call to action on <a href="http://www.arenalguru.com/">Costa Rica Real Estate</a> Company Blog.
